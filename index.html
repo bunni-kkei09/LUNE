@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNÉ | Home</title>
+    <link rel="icon" href="Icon.ico" type="image/ico">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            background-color: lightgoldenrodyellow;
+        }
+
+        .navbar {
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            padding: 15px 40px;
+            box-shadow: 0 1px 10px rgba(0,0,0,0.02);
+            border-bottom: 1px solid #f3e8ff;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-circle {
+            width: 48px;
+            height: 48px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #f5d0fe;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+
+        .logo-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .brand-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: #111111;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin-left: 60px;
+            gap: 5px;
+        }
+
+        .nav-links li a {
+            text-decoration: none;
+            color: #454c56;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links li a.active {
+            background-color: #fdf2f8;
+            color: #db2777;
+        }
+
+        .nav-links li a:hover {
+            background-color: #fef9c3;
+            color: #111111;
+        }
+
+        .home {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .home h2 {
+            margin-bottom: 15px;
+        }
+
+        .home p {
+            margin-bottom: 25px;
+        }
+
+        .home img {
+            width: 50%;
+            height: auto;
+            max-height: 500px;
+            margin-bottom: 20px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #fdf2f8;
+            color: #db2777;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .button:hover {
+            background-color: #fef9c3;
+            color: #111111;
+        }
+
+        .site-footer {
+            background-color: #f3e8ff;
+            text-align: center;
+            padding: 20px;
+            color: #e95da3;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+
+        .site-footer a {
+            color: #db2777;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .nav-links {
+                margin-left: 0;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links li a {
+                padding: 8px 10px;
+                font-size: 11px;
+            }
+
+            .home img {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+
+    <header class="navbar">
+
+        <div class="logo-area">
+            <div class="logo-circle">
+                <img src="LUNE Logo.png" alt="LUNÉ Logo">
+            </div>
+
+            <h1 class="brand-name">LUNÉ</h1>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="login.html">Sign in</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="new-arrivals.html">New Arrivals</a></li>
+        </ul>
+
+    </header>
+
+    <!-- HOME PAGE -->
+
+    <div class="home">
+
+        <h2>Welcome to LUNÉ</h2>
+
+        <p>Discover your style and express yourself with our beautiful collection.</p>
+
+        <img src="VOGUE Poster.jpg" alt="LUNÉ Fashion Poster">
+
+        <p>Fashion is not about what you wear, is about how you express who you are.</p>
+
+        <a href="login.html" class="button">
+            Login to your account
+        </a>
+
+    </div>
+
+    <!-- CONTACT US -->
+
+    <section style="text-align: center;">
+        <h2 style="margin-bottom: 15px;">Contact Us</h2>
+        <p style="margin-bottom: 5px;">Instagram: @LUNÉ.clothing</p>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="site-footer">
+
+        <p>&star; &starf; LUNÉ &star; &starf;</p>
+
+        <p>Contact:
+            <a href="mailto:lunefashion@gmail.com">lunefashion@gmail.com</a>
+        </p>
+
+        <p>Copyright © 2026 | All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>

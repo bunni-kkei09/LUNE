@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNÉ | Collection</title>
+    <link rel="icon" href="Icon.ico" type="image/x-icon">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            background-color: lightgoldenrodyellow;
+        }
+
+        .navbar {
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            padding: 15px 40px;
+            box-shadow: 0 1px 10px rgba(0,0,0,0.02);
+            border-bottom: 1px solid #f3e8ff;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-circle {
+            width: 48px;
+            height: 48px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #f5d0fe;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+
+        .logo-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .brand-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: #111111;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin-left: 60px;
+            gap: 5px;
+        }
+
+        .nav-links li a {
+            text-decoration: none;
+            color: #454c56;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links li a.active {
+            background-color: #fdf2f8;
+            color: #db2777;
+        }
+
+        .nav-links li a:hover {
+            background-color: #fef9c3;
+            color: #111111;
+        }
+
+        .collection-container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .collection-banner {
+            background-color: #fff1f2;
+            border-radius: 12px;
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        .collection-title {
+            color: #111111;
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .collection-intro {
+            color: #6b7280;
+            font-size: 14px;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .collection-link {
+            display: inline-block;
+            background-color: #fdf2f8;
+            color: #db2777;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .collection-link:hover {
+            background-color: #fef9c3;
+            color: #111111;
+        }
+
+        .collection-heading {
+            color: #111111;
+            font-size: 22px;
+            letter-spacing: 1px;
+            margin: 40px 0 25px;
+            text-align: center;
+        }
+
+        .collection-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .collection-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+            transition: transform 0.3s ease, background-color 0.3s ease;
+            text-align: left;
+        }
+
+        .collection-card:hover {
+            transform: translateY(-5px);
+            background-color: #fef9c3;
+        }
+
+        .collection-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .collection-card h3 {
+            color: #db2777;
+            font-size: 16px;
+            margin: 15px 15px 10px;
+        }
+
+        .collection-card p {
+            color: #6b7280;
+            font-size: 14px;
+            margin: 0 15px 15px;
+        }
+
+        .collection-ideas {
+            background-color: #fff1f2;
+            border-left: 6px solid #f5d0fe;
+            border-radius: 8px;
+            padding: 30px;
+            margin-top: 40px;
+            text-align: left;
+        }
+
+        .collection-ideas h2 {
+            color: #111111;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .collection-ideas ul {
+            padding-left: 25px;
+            color: #6b7280;
+            line-height: 2;
+            font-size: 14px;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #fdf2f8;
+            color: #db2777;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .button:hover {
+            background-color: #fef9c3;
+            color: #111111;
+        }
+
+        .site-footer {
+            background-color: #f3e8ff;
+            text-align: center;
+            padding: 20px;
+            color: #e95da3;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+
+        .site-footer a {
+            color: #db2777;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .nav-links {
+                margin-left: 0;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links li a {
+                padding: 8px 10px;
+                font-size: 11px;
+            }
+
+            .collection-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .collection-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="navbar">
+
+        <div class="logo-area">
+            <div class="logo-circle">
+                <img src="LUNE Logo.png" alt="LUNÉ Logo">
+            </div>
+
+            <h1 class="brand-name">LUNÉ</h1>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Sign in</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html" class="active">Collection</a></li>
+            <li><a href="new-arrivals.html">New Arrivals</a></li>
+        </ul>
+
+    </header>
+
+    <!-- COLLECTION PAGE -->
+    <main class="collection-container">
+
+        <section class="collection-banner">
+
+            <h2 class="collection-title">LUNÉ</h2>
+
+            <p class="collection-intro">
+                Step into the world of LUNÉ Fashion. Unveil unique designs, discover your signature style, and express yourself with our newest arrivals.
+            </p>
+
+            <p class="collection-intro">
+                Browse our exclusive collection, find your perfect fit, and step out in style today.
+            </p>
+
+            <a class="collection-link"
+               href="https://www.peashup.com/en/shop/piece-category/y2k-thrift-store/">
+                Explore More →
+            </a>
+
+        </section>
+
+        <!-- POPULAR COLLECTION -->
+        <section>
+
+            <h2 class="collection-heading">Popular Collection</h2>
+
+            <div class="collection-grid">
+
+                <article class="collection-card">
+                    <img src="Summer.png" alt="Summer Collection">
+                    <h3>Summer Collection</h3>
+                    <p>Summer vibe collection</p>
+                </article>
+
+                <article class="collection-card">
+                    <img src="Rainy.png" alt="Rainy Collection">
+                    <h3>Rainy Collection</h3>
+                    <p>Rainy vibe collection</p>
+                </article>
+
+                <article class="collection-card">
+                    <img src="Autumn.png" alt="Autumn Collection">
+                    <h3>Autumn Collection</h3>
+                    <p>Autumn vibe collection</p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- COLLECTION IDEAS -->
+        <section class="collection-ideas">
+
+            <h2>Collection Ideas</h2>
+
+            <ul>
+                <li>Match with the season.</li>
+                <li>Keep you feeling comfortable.</li>
+                <li>Iconic style.</li>
+                <li>Make your days full of happiness.</li>
+            </ul>
+
+            <a href="new-arrivals.html" class="button">
+                Check out our new arrivals
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <p>☆ ★ LUNÉ ☆ ★</p>
+
+        <p>Contact:
+            <a href="mailto:lunefashion@gmail.com">lunefashion@gmail.com</a>
+        </p>
+
+        <p>Copyright © 2026 | All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
+
+```

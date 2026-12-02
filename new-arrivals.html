@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNÉ | New Arrivals</title>
+    <link rel="icon" href="Icon.ico" type="image/x-icon">
+
+    <style>
+        /* Fixed: changed '-' to '*' */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            background-color: lightgoldenrodyellow;
+        }
+
+        .navbar {
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            padding: 15px 40px;
+            box-shadow: 0 1px 10px rgba(0,0,0,0.02);
+            border-bottom: 1px solid #f3e8ff;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-circle {
+            width: 48px;
+            height: 48px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #f5d0fe;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+
+        .logo-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .brand-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: #111111;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin-left: 60px;
+            gap: 5px;
+        }
+
+        .nav-links li a {
+            text-decoration: none;
+            color: #454c56;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links li a.active {
+            background-color: #fdf2f8;
+            color: #db2777;
+        }
+
+        .nav-links li a:hover {
+            background-color: #fef9c3;
+            color: #111111;
+        }
+
+        .new-container {
+            max-width: 1100px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .new-banner {
+            background-color: #fff1f2;
+            border-radius: 12px;
+            padding: 50px 30px;
+            text-align: center;
+        }
+
+        .new-title {
+            color: #111111;
+            font-size: 32px;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        .new-subtitle {
+            color: #6b7280;
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+            max-width: 950px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+            transition: transform 0.3s ease;
+            text-align: left;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .product-info {
+            padding: 20px;
+        }
+
+        .product-name {
+            font-size: 16px;
+            color: #111111;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            color: #db2777;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .new-label {
+            display: inline-block;
+            background-color: #fdf2f8;
+            color: #db2777;
+            font-size: 11px;
+            padding: 6px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            cursor: pointer;
+        }
+
+        .site-footer {
+            background-color: #f3e8ff;
+            text-align: center;
+            padding: 20px;
+            color: #e95da3;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+
+        .site-footer a {
+            color: #db2777;
+            text-decoration: none;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .nav-links {
+                margin-left: 0;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links li a {
+                padding: 8px 10px;
+                font-size: 11px;
+            }
+
+            .product-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .product-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="navbar">
+        <div class="logo-area">
+            <div class="logo-circle">
+                <img src="LUNE Logo.png" alt="LUNÉ Logo">
+            </div>
+            <h1 class="brand-name">LUNÉ</h1>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Sign in</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="new-arrivals.html" class="active">New Arrivals</a></li>
+        </ul>
+    </header>
+
+    <!-- NEW ARRIVALS -->
+    <main class="new-container">
+        <section class="new-banner">
+            <h2 class="new-title">New Arrivals</h2>
+            <p class="new-subtitle">
+                Discover our latest styles and find your new favorites.
+            </p>
+
+            <!-- PRODUCT GRID -->
+            <div class="product-grid">
+
+                <!-- PRODUCT 1 -->
+                <div class="product-card">
+                    <img src="Pink top.jpg" alt="Pink Top">
+                    <div class="product-info">
+                        <span class="new-label">NEW</span>
+                        <h3 class="product-name">Pink Top</h3>
+                        <p class="product-price">9000ks</p><br>
+                        <span class="new-label">Add to cart</span>
+                    </div>
+                </div> <!-- Fixed: added missing closing </div> here -->
+
+                <!-- PRODUCT 2 -->
+                <div class="product-card">
+                    <img src="Plaid top.jpg" alt="Plaid Top">
+                    <div class="product-info">
+                        <span class="new-label">NEW</span>
+                        <h3 class="product-name">Plaid Top</h3>
+                        <p class="product-price">9500ks</p><br>
+                        <span class="new-label">Add to cart</span>
+                    </div>
+                </div>
+
+                <!-- PRODUCT 3 -->
+                <div class="product-card">
+                    <img src="Bunny shoulder-off sweater.jpg" alt="Bunny Sweater">
+                    <div class="product-info">
+                        <span class="new-label">NEW</span>
+                        <h3 class="product-name">Bunny Sweater</h3>
+                        <p class="product-price">7000ks</p><br>
+                        <span class="new-label">Add to cart</span>
+                    </div>
+                </div>
+
+                <!-- PRODUCT 4 -->
+                <div class="product-card">
+                    <img src="Yellow shirt.jpg" alt="Yellow Shirt">
+                    <div class="product-info">
+                        <span class="new-label">NEW</span>
+                        <h3 class="product-name">Stylish Yellow Shirt</h3>
+                        <p class="product-price">6500ks</p><br>
+                        <span class="new-label">Add to cart</span>
+                    </div>
+                </div>
+
+                <!-- PRODUCT 5 -->
+                <div class="product-card">
+                    <img src="Bow skirt.jpg" alt="Bow Skirt">
+                    <div class="product-info">
+                        <span class="new-label">NEW</span>
+                        <h3 class="product-name">Bow Skirt</h3>
+                        <p class="product-price">11000ks</p><br>
+                        <span class="new-label">Add to cart</span>
+                    </div>
+                </div>
+
+                <!-- PRODUCT 6 -->
+                <div class="product-card">
+                    <img src="Bow Jeans.jpg" alt="Everyday Wear">
+                    <div class="product-info">
+                        <span class="new-label">NEW</span>
+                        <h3 class="product-name">Everyday Wear</h3>
+                        <p class="product-price">11500ks</p><br>
+                        <span class="new-label">Add to cart</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <p>☆ ★ LUNÉ ☆ ★</p>
+        <p>Contact:
+            <a href="mailto:lunefashion@gmail.com">lunefashion@gmail.com</a>
+        </p>
+        <p>Copyright © 2026 | All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

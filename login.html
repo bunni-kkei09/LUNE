@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNÉ | Sign In</title>
+    <link rel="icon" href="Icon.ico" type="image/ico">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+        }
+
+        body {
+            background-color: lightgoldenrodyellow;
+        }
+
+        .navbar {
+            background-color: #ffffff;
+            display: flex;
+            align-items: center;
+            padding: 15px 40px;
+            box-shadow: 0 1px 10px rgba(0,0,0,0.02);
+            border-bottom: 1px solid #f3e8ff;
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-circle {
+            width: 48px;
+            height: 48px;
+            background-color: #ffffff;
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid #f5d0fe;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+
+        .logo-circle img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .brand-name {
+            font-size: 22px;
+            font-weight: 700;
+            color: #111111;
+            letter-spacing: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            margin-left: 60px;
+            gap: 5px;
+        }
+
+        .nav-links li a {
+            text-decoration: none;
+            color: #454c56;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .nav-links li a.active {
+            background-color: #fdf2f8;
+            color: #db2777;
+        }
+
+        .nav-links li a:hover {
+            background-color: #fef9c3;
+            color: #111111;
+        }
+
+        /* LOGIN SECTION */
+        .login-section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .login-section h2 {
+            margin-bottom: 15px;
+            color: #111111;
+        }
+
+        form {
+            border: 1px solid #f5d0fe;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 380px;
+            padding: 25px;
+            margin: 20px auto;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+            background-color: #f3e8ff;
+            text-align: left;
+        }
+
+        form h3 {
+            text-align: center;
+            font-style: italic;
+            color: #db2777;
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            font-weight: 600;
+            color: #454c56;
+            margin-bottom: 5px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px 12px;
+            margin-bottom: 15px;
+            border: 1px solid #f3e8ff;
+            border-radius: 8px;
+            color: #111111;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: #db2777;
+        }
+
+        .btn {
+            text-align: center;
+            margin-top: 10px;
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        button, .button {
+            display: inline-block;
+            background-color: #fdf2f8;
+            color: #db2777;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: none;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        button:hover, .button:hover {
+            background-color: #fef9c3;
+            color: #111111;
+        }
+
+       
+        .site-footer {
+            background-color: #f3e8ff;
+            text-align: center;
+            padding: 20px;
+            color: #e95da3;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+
+        .site-footer p {
+            margin-bottom: 5px;
+        }
+
+        .site-footer a {
+            color: #db2777;
+            text-decoration: none;
+        }
+
+        
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+                padding: 15px;
+            }
+
+            .nav-links {
+                margin-left: 0;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .nav-links li a {
+                padding: 8px 10px;
+                font-size: 11px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header class="navbar">
+
+        <div class="logo-area">
+            <div class="logo-circle">
+                <img src="LUNE Logo.png" alt="LUNÉ Logo">
+            </div>
+
+            <h1 class="brand-name">LUNÉ</h1>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html" class="active">Sign in</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="new-arrivals.html">New Arrivals</a></li>
+        </ul>
+
+    </header>
+
+    <!-- LOGIN FORM SECTION -->
+    <div class="login-section">
+        <h2>Login Form</h2>
+
+        <form action="index.html">
+            <h3>Login to find your perfect fit!</h3>
+
+            <label for="uname">Your Name:</label>
+            <input type="text" id="uname" name="uname" required>
+
+            <label for="mail">Your Email:</label>
+            <input type="email" id="mail" name="mail" required>
+
+            <label for="country">Your Country:</label>
+            <input type="text" id="country" name="country">
+
+            <label for="pwd">Code:</label>
+            <input type="password" id="pwd" name="pwd" required>
+
+            <div class="btn">
+          <a href="about.html" class="button">
+            Login to our website!
+        </a>
+
+            </div>
+        </form>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <p>☆ ★ LUNÉ ☆ ★</p>
+
+        <p>Contact:
+            <a href="mailto:lunefashion@gmail.com">lunefashion@gmail.com</a>
+        </p>
+
+        <p>Copyright © 2026 | All rights reserved.</p>
+
+    </footer>
+
+</body>
+</html>
